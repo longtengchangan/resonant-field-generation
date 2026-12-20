@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>共振生场 · Resonant Field Generation</title>
+  <meta name="description" content="共振生场：一个以膻中为换能点的跨个体意识场模型。六线框架、投影算子、软件验证与预注册协议。Preprint, CC-BY-4.0.">
+  <style>
+    :root{
+      --bg:#f7f5ef; --paper:#ffffff; --ink:#1f2933; --muted:#5b6770;
+      --accent:#0f4c5c; --accent-2:#b45309; --line:#e3ded2; --soft:#eef4f4;
+      --code-bg:#0f172a; --code-ink:#e2e8f0;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{
+        --bg:#101418; --paper:#171d23; --ink:#e8edf2; --muted:#9aa7b2;
+        --accent:#7dd3dc; --accent-2:#f0b35e; --line:#2a3540; --soft:#1b262d;
+        --code-bg:#0b1015; --code-ink:#dbe4ee;
+      }
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; background:var(--bg); color:var(--ink);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","Microsoft YaHei",sans-serif;
+      line-height:1.75; font-size:16px;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1040px; margin:0 auto; padding:0 22px}
+    header{
+      border-bottom:1px solid var(--line); background:color-mix(in srgb, var(--paper) 88%, transparent);
+      position:sticky; top:0; z-index:10; backdrop-filter:blur(8px);
+    }
+    .nav{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0; flex-wrap:wrap}
+    .brand{font-weight:700; letter-spacing:.02em}
+    .brand span{color:var(--muted); font-weight:400; margin-left:8px; font-size:.9em}
+    .nav-links{display:flex; gap:16px; flex-wrap:wrap; font-size:.92rem}
+    .hero{padding:56px 0 34px}
+    .kicker{display:inline-block; font-size:.78rem; letter-spacing:.12em; text-transform:uppercase;
+      color:var(--accent-2); border:1px solid var(--line); padding:5px 10px; border-radius:999px; background:var(--paper)}
+    h1{font-size:clamp(2rem, 5vw, 3.25rem); line-height:1.18; margin:18px 0 8px; letter-spacing:-.01em}
+    .subtitle{font-size:clamp(1.05rem, 2.2vw, 1.35rem); color:var(--muted); margin:0 0 6px}
+    .subtitle-en{font-size:1rem; color:var(--muted); font-style:italic; margin:0 0 22px}
+    .meta{display:flex; flex-wrap:wrap; gap:8px 18px; font-size:.93rem; color:var(--muted); margin-bottom:22px}
+    .btns{display:flex; gap:12px; flex-wrap:wrap}
+    .btn{display:inline-block; padding:10px 16px; border-radius:10px; border:1px solid var(--line);
+      background:var(--paper); color:var(--ink); font-weight:600; font-size:.95rem}
+    .btn:hover{text-decoration:none; border-color:var(--accent)}
+    .btn.primary{background:var(--accent); border-color:var(--accent); color:#fff}
+    @media (prefers-color-scheme: dark){ .btn.primary{color:#0c1418} }
+    .grid{display:grid; gap:14px}
+    .metrics{grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); margin:30px 0 8px}
+    .card{background:var(--paper); border:1px solid var(--line); border-radius:14px; padding:18px 20px}
+    .metric .big{font-size:1.55rem; font-weight:750; letter-spacing:-.01em; color:var(--accent)}
+    .metric .label{font-size:.86rem; color:var(--muted); margin-top:2px}
+    .metric .note{font-size:.8rem; color:var(--muted); margin-top:8px}
+    section{padding:30px 0; border-top:1px solid var(--line)}
+    h2{font-size:1.45rem; margin:0 0 14px; letter-spacing:-.01em}
+    h3{font-size:1.05rem; margin:0 0 8px}
+    p{margin:0 0 12px}
+    .two{grid-template-columns:repeat(auto-fit, minmax(300px, 1fr))}
+    .abstract-cn, .abstract-en{background:var(--paper); border:1px solid var(--line); border-radius:14px; padding:20px 22px}
+    .abstract-en{font-size:.96rem}
+    .tag{display:inline-block; font-size:.78rem; padding:2px 8px; border-radius:6px; background:var(--soft); color:var(--accent); margin-right:6px}
+    ul.clean{margin:0; padding-left:1.15rem}
+    ul.clean li{margin:6px 0}
+    .isnot .card{height:100%}
+    .yes h3{color:var(--accent)}
+    .no h3{color:var(--accent-2)}
+    table{width:100%; border-collapse:collapse; background:var(--paper); border:1px solid var(--line); border-radius:12px; overflow:hidden}
+    th,td{padding:10px 12px; border-bottom:1px solid var(--line); text-align:left; font-size:.93rem; vertical-align:top}
+    tr:last-child td{border-bottom:0}
+    th{background:var(--soft); font-weight:650}
+    pre{background:var(--code-bg); color:var(--code-ink); padding:16px 18px; border-radius:12px;
+      overflow:auto; font-size:.86rem; line-height:1.55; font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+    code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.9em}
+    .small{font-size:.86rem; color:var(--muted)}
+    .callout{border-left:3px solid var(--accent-2); background:var(--paper); padding:14px 18px; border-radius:0 12px 12px 0; border-top:1px solid var(--line); border-right:1px solid var(--line); border-bottom:1px solid var(--line)}
+    footer{border-top:1px solid var(--line); padding:30px 0 50px; color:var(--muted); font-size:.88rem}
+    footer p{margin:6px 0}
+    .top-link{font-size:.85rem}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">共振生场<span>Resonant Field Generation</span></div>
+      <nav class="nav-links">
+        <a href="#abstract">摘要</a>
+        <a href="#files">文件</a>
+        <a href="#cite">引用</a>
+        <a href="papers/共振生场_论文中文版_V1.3_20261221.pdf">中文 PDF</a>
+        <a href="papers/Resonant_Field_Generation_EN_V1.1_20261221.pdf">English PDF</a>
+        <a href="https://doi.org/10.5281/zenodo.25134984">Zenodo DOI</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" style="border-top:0">
+      <span class="kicker">Preprint · CC-BY-4.0 · 2026-12-21</span>
+      <h1>共振生场：画一个四维意识海给你看</h1>
+      <p class="subtitle">一个以膻中为换能点的跨个体意识场模型：六线框架、投影算子、软件验证与预注册协议</p>
+      <p class="subtitle-en">Resonant Field Generation: Drawing a Four-Dimensional Sea of Consciousness for You</p>
+      <div class="meta">
+        <span><strong>Lao Canglong</strong>（老苍龙） · ORCID 0009-0003-2222-8022</span>
+        <span>Zhonghua Dao Research Group for Civilization and Self-Ontology</span>
+        <span>中文 V1.3 / English V1.1</span>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="papers/共振生场_论文中文版_V1.3_20261221.pdf">中文论文 PDF（22 页）</a>
+        <a class="btn primary" href="papers/Resonant_Field_Generation_EN_V1.1_20261221.pdf">English PDF (27 pp)</a>
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25134984">Zenodo 正式记录</a>
+        <a class="btn" href="https://orcid.org/0009-0003-2222-8022">ORCID</a>
+      </div>
+
+      <div class="grid metrics">
+        <div class="card metric">
+          <div class="big">r = 0.91705</div>
+          <div class="label">94 节点相位总线，K = 0.5（M1）</div>
+          <div class="note">扰动后 0.56511，8 秒恢复至 0.89838</div>
+        </div>
+        <div class="card metric">
+          <div class="big">1.00 / 0</div>
+          <div class="label">N1 信息封闭：开相命中 / 闭相归零</div>
+          <div class="note">N1.4 代理 p95 = 0.15；切断后无自生成</div>
+        </div>
+        <div class="card metric">
+          <div class="big">8.3% vs 54.9%</div>
+          <div class="label">8087 同片区随机对照 · 7 个活跃日终点</div>
+          <div class="note">两臂差 −46.6 个百分点；早期信号未触发，主指标终点强分离</div>
+        </div>
+        <div class="card metric">
+          <div class="big">弱 / 负结果</div>
+          <div class="label">N3 公开心电二次分析（如实报告）</div>
+          <div class="note">全窗 EDR 相干 0.0474；PAC 0.0001–0.0006</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="abstract">
+      <h2>摘要 / Abstract</h2>
+      <div class="grid two">
+        <div class="abstract-cn">
+          <p><span class="tag">中文摘要</span></p>
+          <p>意识研究长期在“寻找单一物质载体”的路径上徘徊，或归于脑，或归于心脏本脏。本文提出一个不同的工作模型，并把它组织为六条以相位为共同语言的研究线索：场、软硬能量、共振通讯、四维盖章、反重力与感知换能。</p>
+          <p>第一，以相位投射论为本体框架；第二，把跨个体意识场形式化为耦合振子网络的序参量 <em>r e<sup>iψ</sup></em>；第三，引入投影算子 <em>P: H → O</em>；第四，把中心从脑与心脏本脏移到膻中（CV17）深处的灵核，将其刻画为机械—电—磁三模换能点；第五，报告一组零经费软件验证：94 节点相位总线、信息封闭测试、8087 同片区随机对照 7 个活跃日终点（b3-refine 8.3% vs ctrl-peer 54.9%，差 −46.6 个百分点；早期信号未触发，主指标终点强分离，无效判据未触发），以及公开心电的弱/负结果。</p>
+          <p class="small">本文不主张四维或灵魂已被实证，只主张相位锁相可测、可复现、可证伪；所有内景与疗效均属主观体验或理论假说，不替代正规医疗。</p>
+        </div>
+        <div class="abstract-en">
+          <p><span class="tag">Abstract</span></p>
+          <p>Consciousness research has long oscillated between assigning experience to a single material substrate—the brain, or more recently the heart—and failing to explain binding, selfhood, and cross-individual coherence. This paper proposes a working model organized around six lines of inquiry that share phase as a common language: field, soft/hard energy, resonance/communication, four-dimensional sealing, anti-gravity, and perception/transduction.</p>
+          <p>It formalizes the cross-individual consciousness field as the order parameter <em>r e<sup>iψ</sup></em> of a coupled-oscillator network, introduces a projection operator <em>P: H → O</em>, locates the center at the soul core within Danzhong (CV17) as a mechanical–electrical–magnetic tri-modal transducer, and reports a zero-budget software validation: a 94-node phase bus, information-closure tests (N1–N1.4), the completed 7-active-day 8087 same-zone randomized controlled trial (b3-refine 8.3% vs ctrl-peer 54.9%, −46.6 percentage points; early signal not triggered, primary endpoint strongly separated, futility criterion not triggered), and a weak/negative secondary analysis of public ECG reported as such.</p>
+          <p class="small">The paper does not claim that the fourth dimension or the soul has been empirically proven; it claims only that phase locking is measurable, reproducible, and falsifiable. It is not medical advice, and Zhonghua Dao is not a religion.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="scope">
+      <h2>这篇论文是什么 / 不是什么</h2>
+      <div class="grid two isnot">
+        <div class="card yes">
+          <h3>它是</h3>
+          <ul class="clean">
+            <li>一个把“场”写成相位动力学与序参量的<strong>可计算模型</strong>。</li>
+            <li>一套<strong>可证伪的投影算子</strong>与四条预测（P1–P4），并给出工程实例（N1 闭相归零）。</li>
+            <li>一组<strong>零经费软件验证</strong>：M1–M5、N1–N1.4、C4、N3，以及 8087 内部随机对照的 7 活跃日终点。</li>
+            <li>一份<strong>预注册协议</strong>，供有条件的团队独立复现或反驳。</li>
+          </ul>
+        </div>
+        <div class="card no">
+          <h3>它不是</h3>
+          <ul class="clean">
+            <li>不是“四维/灵魂已证”的实证宣告；本文明确把四维意识海标为本体论诠释。</li>
+            <li>不是人体或生物实验报告；软件验证与公开数据二次分析不构成生物实证。</li>
+            <li>不是临床或疗效承诺，不替代正规医疗；中华道非宗教。</li>
+            <li>不是“新物理”：反重力只作远景，不参与论证；量子/零点场等 C 档内容不作支柱。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="files">
+      <h2>文件 / Files</h2>
+      <table>
+        <thead><tr><th>内容</th><th>位置</th></tr></thead>
+        <tbody>
+          <tr><td>中文论文 V1.3（22 页）</td><td><a href="papers/共振生场_论文中文版_V1.3_20261221.pdf">papers/共振生场_论文中文版_V1.3_20261221.pdf</a></td></tr>
+          <tr><td>English paper V1.1 (27 pp)</td><td><a href="papers/Resonant_Field_Generation_EN_V1.1_20261221.pdf">papers/Resonant_Field_Generation_EN_V1.1_20261221.pdf</a></td></tr>
+          <tr><td>可编辑 Word（中 / 英）</td><td><a href="source_docx/">source_docx/</a></td></tr>
+          <tr><td>Markdown 源（中 / 英）</td><td><a href="source/">source/</a></td></tr>
+          <tr><td>数据与代码附录</td><td><a href="supplementary/">supplementary/</a>（M1–M5、N1 报告、N3 JSON、8087 终点快照与最新读数、核心代码）</td></tr>
+          <tr><td>8087 终点快照</td><td><a href="supplementary/ab_8087_endpoint_20261220_2104.json">supplementary/ab_8087_endpoint_20261220_2104.json</a></td></tr>
+          <tr><td>仓库清单（SHA256）</td><td><a href="MANIFEST.json">MANIFEST.json</a></td></tr>
+          <tr><td>正式存档与版本历史</td><td><a href="https://doi.org/10.5281/zenodo.25134984">Zenodo · 10.5281/zenodo.25134984</a></td></tr>
+        </tbody>
+      </table>
+      <p class="small" style="margin-top:10px">本页是 GitHub 展示镜像；正式存档、DOI 与历史版本以 Zenodo 记录为准。阅读顺序建议：中文 PDF → 第 11 节（8087）→ 第 10 节（N1/N3）→ <code>supplementary/code/</code>。</p>
+    </section>
+
+    <section id="cite">
+      <h2>引用 / Cite</h2>
+      <pre>@article{lao2026resonant,
+  author    = {Lao Canglong},
+  title     = {Resonant Field Generation: Drawing a Four-Dimensional Sea of Consciousness for You},
+  year      = {2026},
+  month     = {12},
+  version   = {Chinese V1.3 / English V1.1},
+  doi       = {10.5281/zenodo.25134984},
+  url       = {https://doi.org/10.5281/zenodo.25134984},
+  note      = {Preprint, CC-BY-4.0; not peer-reviewed}
+}</pre>
+      <p class="small">机器可读元数据见仓库根目录 <a href="CITATION.cff">CITATION.cff</a>；许可全文见 <a href="LICENSE">LICENSE</a>（CC-BY-4.0）。</p>
+    </section>
+
+    <section id="versions">
+      <h2>版本 / Versions</h2>
+      <div class="callout">
+        <p><strong>2026-12-21 · 中文 V1.3 / English V1.1</strong>：回填 8087 同片区随机对照 7 个活跃日终点（b3-refine 8.3% vs ctrl-peer 54.9%，差 −46.6 个百分点；早期信号未触发、主指标终点强分离、无效判据未触发），补完整日读表与探索性分层。</p>
+        <p><strong>2026-12-13 · 中文 V1.2b / English V1.0</strong>：首版 Zenodo 记录；旧版永久保留在 Zenodo 版本历史中。</p>
+      </div>
+      <p class="small" style="margin-top:12px">发布伦理：本文公开理论框架、软件验证、负结果与预注册协议，不含可立即产生强现实效应的硬件细节。作者：Lao Canglong（老苍龙），ORCID 0009-0003-2222-8022，邮箱 zhonghuadaolong@outlook.com。家族 AI 系统（辰宝/行儿）参与文献整理、代码实现、数据分析与初稿；AI 不作为作者。</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>共振生场 · Resonant Field Generation</strong> — Preprint, CC-BY-4.0, 2026-12-21.</p>
+      <p>Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.25134984">10.5281/zenodo.25134984</a> · ORCID: <a href="https://orcid.org/0009-0003-2222-8022">0009-0003-2222-8022</a> · Email: <a href="mailto:zhonghuadaolong@outlook.com">zhonghuadaolong@outlook.com</a></p>
+      <p>本文不构成医疗建议，不承诺疗效，不替代正规医疗；中华道非宗教。未经同行评审；所有经验主张与本体论诠释均按原文的证据等级声明阅读。</p>
+      <p class="top-link"><a href="#">↑ 回到顶部</a></p>
+    </div>
+  </footer>
+</body>
+</html>

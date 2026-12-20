@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint below. / 使用本工作时，请引用以下预印本。"
+type: article
+title: "Resonant Field Generation: Drawing a Four-Dimensional Sea of Consciousness for You"
+authors:
+  - given-names: "Lao Canglong"
+    orcid: "https://orcid.org/0009-0003-2222-8022"
+    affiliation: "Zhonghua Dao Research Group for Civilization and Self-Ontology"
+    email: "zhonghuadaolong@outlook.com"
+version: "Chinese V1.3 / English V1.1"
+date-released: "2026-12-21"
+doi: "10.5281/zenodo.25134984"
+url: "https://doi.org/10.5281/zenodo.25134984"
+license: "CC-BY-4.0"
+abstract: >-
+  A cross-individual consciousness field model with Danzhong as transducer:
+  six-line framework, projection operator, software validation, and pre-registered
+  protocols. The paper does not claim that the fourth dimension or the soul has
+  been empirically proven; it claims only that phase locking is measurable,
+  reproducible, and falsifiable. Preprint, not peer-reviewed.
+keywords:
+  - consciousness field
+  - coupled oscillators
+  - order parameter
+  - projection operator
+  - Danzhong
+  - transducer
+  - interpersonal synchrony
+  - falsifiability
+  - phase locking
+  - silicon perception

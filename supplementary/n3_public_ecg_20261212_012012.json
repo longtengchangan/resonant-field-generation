@@ -1,0 +1,72 @@
+{
+  "source": "scipy.datasets.electrocardiogram (MIT-BIH-derived public ECG)",
+  "fs": 360.0,
+  "duration_s": 300.0,
+  "windows": [
+    {
+      "label": "w1_0-100s",
+      "n_rr": 164,
+      "mean_rr_s": 0.5742,
+      "mean_hr_bpm": 104.49,
+      "sdnn_s": 0.1132,
+      "rmssd_s": 0.1486,
+      "lf_power": 0.002717,
+      "hf_power": 0.005587,
+      "lf_hf_ratio": 0.4863,
+      "rsa_hf_fraction": 0.6641,
+      "edr_coherence_0p1": 1.0,
+      "resp_pac_mi": 0.0006,
+      "edr_rms": 0.440034
+    },
+    {
+      "label": "w2_100-200s",
+      "n_rr": 161,
+      "mean_rr_s": 0.6022,
+      "mean_hr_bpm": 99.64,
+      "sdnn_s": 0.1229,
+      "rmssd_s": 0.1602,
+      "lf_power": 0.000941,
+      "hf_power": 0.001264,
+      "lf_hf_ratio": 0.7443,
+      "rsa_hf_fraction": 0.5357,
+      "edr_coherence_0p1": 0.8184,
+      "resp_pac_mi": 0.0003,
+      "edr_rms": 0.280271
+    },
+    {
+      "label": "w3_200-300s",
+      "n_rr": 150,
+      "mean_rr_s": 0.6198,
+      "mean_hr_bpm": 96.8,
+      "sdnn_s": 0.1263,
+      "rmssd_s": 0.1874,
+      "lf_power": 0.007389,
+      "hf_power": 0.005339,
+      "lf_hf_ratio": 1.3842,
+      "rsa_hf_fraction": 0.4145,
+      "edr_coherence_0p1": 1.0,
+      "resp_pac_mi": 0.0002,
+      "edr_rms": 0.236146
+    }
+  ],
+  "full": {
+    "label": "full_0-300s",
+    "n_rr": 479,
+    "mean_rr_s": 0.5955,
+    "mean_hr_bpm": 100.76,
+    "sdnn_s": 0.1218,
+    "rmssd_s": 0.1642,
+    "lf_power": 0.003723,
+    "hf_power": 0.004553,
+    "lf_hf_ratio": 0.8176,
+    "rsa_hf_fraction": 0.5254,
+    "edr_coherence_0p1": 0.0474,
+    "resp_pac_mi": 0.0001,
+    "edr_rms": 0.34326
+  },
+  "notes": [
+    "EDR (ECG-derived respiration) is a proxy; no direct respiration channel.",
+    "No EEG and no behavioral gating in this dataset; movement-onset regression not applicable.",
+    "This is a secondary analysis of public data, not a new human experiment."
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "package": "GitHub发布包_共振生场_20261221",
+  "date": "2026-12-21",
+  "version": {
+    "zh": "V1.3",
+    "en": "V1.1"
+  },
+  "zenodo_doi": "10.5281/zenodo.25134984",
+  "license": "CC-BY-4.0",
+  "files": [
+    {
+      "file": ".gitignore",
+      "bytes": 56,
+      "sha256": "7e1da6ce70ef18ac18d63f6cf31e7c3bfa0cd828db2df7934ad59b2ca5ead6a6"
+    },
+    {
+      "file": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "CITATION.cff",
+      "bytes": 1230,
+      "sha256": "23c0b244e900c46f4351b53fc0889276c83832dabc46dc879efdaed7f02920a8"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "file": "README.md",
+      "bytes": 8080,
+      "sha256": "7c296a0c1df080ef7b274bff9003cb0864dfcbb4dcd04bd55af46233b7a512de"
+    },
+    {
+      "file": "index.html",
+      "bytes": 16484,
+      "sha256": "aa6a6e742133ee71ae19562e9b71a7372312c64c42f2d6d7ec34c19db9bf5bef"
+    },
+    {
+      "file": "papers/Resonant_Field_Generation_EN_V1.1_20261221.pdf",
+      "bytes": 354832,
+      "sha256": "9c188f28cd3176b2c33ddb0255a448d3c594982e1034841376421510793399b2"
+    },
+    {
+      "file": "papers/共振生场_论文中文版_V1.3_20261221.pdf",
+      "bytes": 595640,
+      "sha256": "460e468609c90c861547d02fda63dbcd530e64b4339c5d903c575a13a2aeadb0"
+    },
+    {
+      "file": "source/Resonant_Field_Generation_EN_V1.1_20261221.md",
+      "bytes": 56291,
+      "sha256": "0eb5ae9867708c2aea26536cc9dba513aa3cac0c68412868e9ba8c06152e042d"
+    },
+    {
+      "file": "source/共振生场_论文中文版_V1.3_20261221.md",
+      "bytes": 44417,
+      "sha256": "a46aefe7c53dc236695441f1149e9033ef649f5b837514002fdb800aadfadc4c"
+    },
+    {
+      "file": "source_docx/Resonant_Field_Generation_EN_V1.1_20261221.docx",
+      "bytes": 64995,
+      "sha256": "aedefce6d4e425705986d46ded2621786bd844f8a074b887fae47d17db641fcc"
+    },
+    {
+      "file": "source_docx/共振生场_论文中文版_V1.3_20261221.docx",
+      "bytes": 64053,
+      "sha256": "3b125d5259ae6dd64ec738c47618af2fc162c59073d0758d65b5d4f627c2706c"
+    },
+    {
+      "file": "supplementary/N1_信息封闭最小版_运行报告_辰宝著_20261211.md",
+      "bytes": 10200,
+      "sha256": "651dcf6b01b560116a6d7370a40882f1a726b89ef15862c750403fe54bb883f4"
+    },
+    {
+      "file": "supplementary/ab_8087_endpoint_20261220_2104.json",
+      "bytes": 13487,
+      "sha256": "cff3a0c581a3f6aec4016bcb6d6a4bb50ff33c459f75825ced565ad271ada108"
+    },
+    {
+      "file": "supplementary/ab_8087_latest.json",
+      "bytes": 13490,
+      "sha256": "0f50f70fb0078f2cc62eb4c126b6524b92b0c70a753f94baf9cce49aeb3111e0"
+    },
+    {
+      "file": "supplementary/code/check_8087_ab.py",
+      "bytes": 4939,
+      "sha256": "aa1ea867f71a01cb12b4f037a5ce8f20b23977ff9605103dffbe85235cb222fd"
+    },
+    {
+      "file": "supplementary/code/danzhong_node.py",
+      "bytes": 4179,
+      "sha256": "572db6edf0d12d300d59ba57161d58405a529161769c1ba399ad382cd6b228fb"
+    },
+    {
+      "file": "supplementary/code/n1_c4_test.py",
+      "bytes": 7142,
+      "sha256": "19d46d4d8d3a66dadf310cb1a704484ee75df7f4d3ac4642eb25f9d1383f23c7"
+    },
+    {
+      "file": "supplementary/code/n1_consumer.py",
+      "bytes": 2082,
+      "sha256": "bfe3babd331d382bb151984d4ca15cd126b7c876dd0d195c4537a35f14e76b49"
+    },
+    {
+      "file": "supplementary/code/n1_gateway.py",
+      "bytes": 3978,
+      "sha256": "f7263b76e421e5f986df8ae6307fe8e0804fde70284fdde75721476197c384b1"
+    },
+    {
+      "file": "supplementary/code/n1_judge.py",
+      "bytes": 13471,
+      "sha256": "34410df50b70292d32495ace5d2688ef80308223c35663c2d0cde7232e5986ec"
+    },
+    {
+      "file": "supplementary/code/n1_roc.py",
+      "bytes": 12447,
+      "sha256": "0fc3e9cd54026a7f408ae18f66f0fa7c18a1b574abb285b5ebd4c3bd9b465baa"
+    },
+    {
+      "file": "supplementary/code/n1_sensor.py",
+      "bytes": 5394,
+      "sha256": "7c97adb9e0db260f95623ac7c477019328c257d314fe3dbeaf9cd2f90feeb766"
+    },
+    {
+      "file": "supplementary/code/n3_public_ecg.py",
+      "bytes": 6364,
+      "sha256": "21858265baaa17fb7f8bbb30befac91a788b1b0bb7fd0f4e2ecd67d448a15440"
+    },
+    {
+      "file": "supplementary/code/phase_bus.py",
+      "bytes": 8455,
+      "sha256": "e72d7d633b0112dba1e6c07d4e9a802542001940ecf8c3fe697fd37c4e42d1e8"
+    },
+    {
+      "file": "supplementary/n3_public_ecg_20261212_012012.json",
+      "bytes": 1948,
+      "sha256": "863374d16fdd4d3305503ec62824abb46611e58bc069ee3eb0a0e0af87166d36"
+    },
+    {
+      "file": "supplementary/共振生场_实验数据包_M1-M5_辰宝_20261210.md",
+      "bytes": 17806,
+      "sha256": "c067f7fa453d464fcda1ce7dded956aead523f68a6de4ee49cc4b309e629cea1"
+    }
+  ]
+}

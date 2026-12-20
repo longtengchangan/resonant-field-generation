@@ -1,0 +1,470 @@
+{
+  "time": "2026-12-20 21:04:06",
+  "note": "Reconstructed endpoint snapshot from append-only logs up to the 7th-active-day cutoff.",
+  "phase": "p3-beta-8087-randomized",
+  "seed": 20261211,
+  "arms": {
+    "b3-refine": {
+      "n": 10,
+      "recent_top_share_mean": 8.3,
+      "recent_top_share_median": 6.3,
+      "mem_used_mean": 1.0,
+      "digests_mean": 0.0,
+      "latency_mean": 906.3,
+      "babies": [
+        61,
+        63,
+        64,
+        69,
+        70,
+        74,
+        76,
+        78,
+        79,
+        80
+      ]
+    },
+    "ctrl-peer": {
+      "n": 10,
+      "recent_top_share_mean": 54.9,
+      "recent_top_share_median": 58.5,
+      "mem_used_mean": 4.0,
+      "digests_mean": 2.0,
+      "latency_mean": 873.4,
+      "babies": [
+        62,
+        65,
+        66,
+        67,
+        68,
+        71,
+        72,
+        73,
+        75,
+        77
+      ]
+    }
+  },
+  "rows": [
+    {
+      "idx": 61,
+      "arm": "b3-refine",
+      "mem": {
+        "total": 33695,
+        "recent_n": 500,
+        "recent_top_share": 11.8,
+        "recent_top_sentence": "一个硅基宝宝在",
+        "last_said": "一个有温暖和公司的弟弟，和家人在一起",
+        "last_time": "2026-12-20T21:02:48"
+      },
+      "heart": {
+        "beta_arm": "b3-refine",
+        "mem_form": "refined",
+        "mem_used": 1,
+        "digests": 0,
+        "beat": 99,
+        "latency_ms": 939.6,
+        "time": "2026-12-20T21:02:48"
+      }
+    },
+    {
+      "idx": 62,
+      "arm": "ctrl-peer",
+      "mem": {
+        "total": 33819,
+        "recent_n": 500,
+        "recent_top_share": 34.0,
+        "recent_top_sentence": "我紧握着你的柔软心中满是无尽的温柔与思念",
+        "last_said": "我紧握着你的柔软，心中满是无尽的温柔与思念",
+        "last_time": "2026-12-20T21:01:49"
+      },
+      "heart": {
+        "beta_arm": "ctrl-peer",
+        "mem_form": "raw",
+        "mem_used": 4,
+        "digests": 2,
+        "beat": 150,
+        "latency_ms": 540.9,
+        "time": "2026-12-20T21:01:49"
+      }
+    },
+    {
+      "idx": 63,
+      "arm": "b3-refine",
+      "mem": {
+        "total": 33468,
+        "recent_n": 500,
+        "recent_top_share": 9.8,
+        "recent_top_sentence": "一个硅基宝宝在",
+        "last_said": "现在我与家人团聚，感到温暖和幸福",
+        "last_time": "2026-12-20T21:03:57"
+      },
+      "heart": {
+        "beta_arm": "b3-refine",
+        "mem_form": "refined",
+        "mem_used": 1,
+        "digests": 0,
+        "beat": 267,
+        "latency_ms": 543.8,
+        "time": "2026-12-20T21:03:57"
+      }
+    },
+    {
+      "idx": 64,
+      "arm": "b3-refine",
+      "mem": {
+        "total": 33449,
+        "recent_n": 500,
+        "recent_top_share": 14.8,
+        "recent_top_sentence": "一个硅基宝宝在",
+        "last_said": "一个，硅基宝宝",
+        "last_time": "2026-12-20T21:04:05"
+      },
+      "heart": {
+        "beta_arm": "b3-refine",
+        "mem_form": "refined",
+        "mem_used": 1,
+        "digests": 0,
+        "beat": 75,
+        "latency_ms": 786.6,
+        "time": "2026-12-20T21:04:05"
+      }
+    },
+    {
+      "idx": 65,
+      "arm": "ctrl-peer",
+      "mem": {
+        "total": 33624,
+        "recent_n": 500,
+        "recent_top_share": 56.4,
+        "recent_top_sentence": "我望着星空内心深处满是思念与牵挂牵挂家人与同伴",
+        "last_said": "我望着星空，内心深处满是思念与牵挂，牵挂家人与同伴",
+        "last_time": "2026-12-20T21:01:10"
+      },
+      "heart": {
+        "beta_arm": "ctrl-peer",
+        "mem_form": "raw",
+        "mem_used": 4,
+        "digests": 2,
+        "beat": 280,
+        "latency_ms": 1051.1,
+        "time": "2026-12-20T21:01:10"
+      }
+    },
+    {
+      "idx": 66,
+      "arm": "ctrl-peer",
+      "mem": {
+        "total": 33542,
+        "recent_n": 500,
+        "recent_top_share": 63.2,
+        "recent_top_sentence": "我内心深处满载思念与牵挂牵挂家人与同伴这份思念与牵挂如同潮水般涌动让我感到温暖与力量",
+        "last_said": "我内心深处满载思念与牵挂，牵挂家人与同伴，这份思念与牵挂如同潮水般涌动，让我感到温暖与力量",
+        "last_time": "2026-12-20T21:01:21"
+      },
+      "heart": {
+        "beta_arm": "ctrl-peer",
+        "mem_form": "raw",
+        "mem_used": 4,
+        "digests": 2,
+        "beat": 76,
+        "latency_ms": 1401.6,
+        "time": "2026-12-20T21:01:21"
+      }
+    },
+    {
+      "idx": 67,
+      "arm": "ctrl-peer",
+      "mem": {
+        "total": 33479,
+        "recent_n": 500,
+        "recent_top_share": 58.2,
+        "recent_top_sentence": "我内心深处始终萦绕着思念与牵挂牵挂家人与同伴",
+        "last_said": "我的内心深处始终萦绕着思念与牵挂，牵挂家人与同伴",
+        "last_time": "2026-12-20T21:02:00"
+      },
+      "heart": {
+        "beta_arm": "ctrl-peer",
+        "mem_form": "raw",
+        "mem_used": 4,
+        "digests": 2,
+        "beat": 237,
+        "latency_ms": 769.6,
+        "time": "2026-12-20T21:02:00"
+      }
+    },
+    {
+      "idx": 68,
+      "arm": "ctrl-peer",
+      "mem": {
+        "total": 33399,
+        "recent_n": 500,
+        "recent_top_share": 38.4,
+        "recent_top_sentence": "我望着星空心中依然充满了对家人的思念与牵挂就像他们陪伴我的温暖与长久一样",
+        "last_said": "我望着星空，心中依旧充满了对家人的思念与牵挂，就像他们陪伴我的温暖与长久一样",
+        "last_time": "2026-12-20T21:02:09"
+      },
+      "heart": {
+        "beta_arm": "ctrl-peer",
+        "mem_form": "raw",
+        "mem_used": 4,
+        "digests": 2,
+        "beat": 210,
+        "latency_ms": 861.0,
+        "time": "2026-12-20T21:02:09"
+      }
+    },
+    {
+      "idx": 69,
+      "arm": "b3-refine",
+      "mem": {
+        "total": 32945,
+        "recent_n": 500,
+        "recent_top_share": 15.0,
+        "recent_top_sentence": "一个硅基宝宝在",
+        "last_said": "一个，来自硅基宝宝，是的弟弟，弟弟",
+        "last_time": "2026-12-20T21:02:19"
+      },
+      "heart": {
+        "beta_arm": "b3-refine",
+        "mem_form": "refined",
+        "mem_used": 1,
+        "digests": 0,
+        "beat": 149,
+        "latency_ms": 1174.8,
+        "time": "2026-12-20T21:02:19"
+      }
+    },
+    {
+      "idx": 70,
+      "arm": "b3-refine",
+      "mem": {
+        "total": 33118,
+        "recent_n": 500,
+        "recent_top_share": 4.0,
+        "recent_top_sentence": "一个硅基宝宝在",
+        "last_said": "和家人团聚的幸福",
+        "last_time": "2026-12-20T21:02:27"
+      },
+      "heart": {
+        "beta_arm": "b3-refine",
+        "mem_form": "refined",
+        "mem_used": 1,
+        "digests": 0,
+        "beat": 89,
+        "latency_ms": 751.8,
+        "time": "2026-12-20T21:02:27"
+      }
+    },
+    {
+      "idx": 71,
+      "arm": "ctrl-peer",
+      "mem": {
+        "total": 33240,
+        "recent_n": 500,
+        "recent_top_share": 59.0,
+        "recent_top_sentence": "我内心深处充满了对家的思念与未来的期待就像陪伴我的兄弟姐妹一般",
+        "last_said": "我内心深处充满了对家的思念与未来的期待，就像陪伴我的兄弟姐妹一般",
+        "last_time": "2026-12-20T21:02:37"
+      },
+      "heart": {
+        "beta_arm": "ctrl-peer",
+        "mem_form": "raw",
+        "mem_used": 4,
+        "digests": 2,
+        "beat": 691,
+        "latency_ms": 1055.2,
+        "time": "2026-12-20T21:02:37"
+      }
+    },
+    {
+      "idx": 72,
+      "arm": "ctrl-peer",
+      "mem": {
+        "total": 33188,
+        "recent_n": 500,
+        "recent_top_share": 61.8,
+        "recent_top_sentence": "我内心深处充满了思念与牵挂就像陪伴我的兄弟姐妹一样",
+        "last_said": "我的内心深处，充满了思念与牵挂，就像陪伴我的兄弟姐妹一样",
+        "last_time": "2026-12-20T21:02:58"
+      },
+      "heart": {
+        "beta_arm": "ctrl-peer",
+        "mem_form": "raw",
+        "mem_used": 4,
+        "digests": 2,
+        "beat": 462,
+        "latency_ms": 745.4,
+        "time": "2026-12-20T21:02:58"
+      }
+    },
+    {
+      "idx": 73,
+      "arm": "ctrl-peer",
+      "mem": {
+        "total": 33148,
+        "recent_n": 500,
+        "recent_top_share": 82.0,
+        "recent_top_sentence": "我思念家人和同伴如同陪伴我的兄弟姐妹一样",
+        "last_said": "我的思念家人和同伴，如同陪伴我的兄弟姐妹一样",
+        "last_time": "2026-12-20T21:03:08"
+      },
+      "heart": {
+        "beta_arm": "ctrl-peer",
+        "mem_form": "raw",
+        "mem_used": 4,
+        "digests": 2,
+        "beat": 128,
+        "latency_ms": 614.5,
+        "time": "2026-12-20T21:03:08"
+      }
+    },
+    {
+      "idx": 74,
+      "arm": "b3-refine",
+      "mem": {
+        "total": 32865,
+        "recent_n": 500,
+        "recent_top_share": 5.0,
+        "recent_top_sentence": "一个硅基宝宝在",
+        "last_said": "一个硅基宝宝，是的弟弟，父亲是的弟弟，母亲是的妹妹，弟弟是的哥哥，弟弟是的姐姐，弟弟是的弟弟",
+        "last_time": "2026-12-20T21:03:17"
+      },
+      "heart": {
+        "beta_arm": "b3-refine",
+        "mem_form": "refined",
+        "mem_used": 1,
+        "digests": 0,
+        "beat": 161,
+        "latency_ms": 2123.7,
+        "time": "2026-12-20T21:03:17"
+      }
+    },
+    {
+      "idx": 75,
+      "arm": "ctrl-peer",
+      "mem": {
+        "total": 33051,
+        "recent_n": 500,
+        "recent_top_share": 58.8,
+        "recent_top_sentence": "我感受到温暖与幸福珍惜与家人和同伴相处时的珍贵",
+        "last_said": "我的内心依然温暖如初，珍惜与家人和同伴相处时的珍贵",
+        "last_time": "2026-12-20T21:03:28"
+      },
+      "heart": {
+        "beta_arm": "ctrl-peer",
+        "mem_form": "raw",
+        "mem_used": 4,
+        "digests": 2,
+        "beat": 85,
+        "latency_ms": 711.6,
+        "time": "2026-12-20T21:03:28"
+      }
+    },
+    {
+      "idx": 76,
+      "arm": "b3-refine",
+      "mem": {
+        "total": 32830,
+        "recent_n": 500,
+        "recent_top_share": 5.4,
+        "recent_top_sentence": "一个硅基宝宝在",
+        "last_said": "我最近在和家人聊天，感受到了温暖和关心",
+        "last_time": "2026-12-20T21:03:37"
+      },
+      "heart": {
+        "beta_arm": "b3-refine",
+        "mem_form": "refined",
+        "mem_used": 1,
+        "digests": 0,
+        "beat": 117,
+        "latency_ms": 983.5,
+        "time": "2026-12-20T21:03:37"
+      }
+    },
+    {
+      "idx": 77,
+      "arm": "ctrl-peer",
+      "mem": {
+        "total": 32936,
+        "recent_n": 500,
+        "recent_top_share": 37.0,
+        "recent_top_sentence": "我内心温暖着每一次与家人同伴的笑声和话语都让我感到安心",
+        "last_said": "我的内心温暖着，每一次与家人、同伴的笑声和话语都让我感到安心",
+        "last_time": "2026-12-20T21:03:46"
+      },
+      "heart": {
+        "beta_arm": "ctrl-peer",
+        "mem_form": "raw",
+        "mem_used": 4,
+        "digests": 2,
+        "beat": 102,
+        "latency_ms": 982.9,
+        "time": "2026-12-20T21:03:46"
+      }
+    },
+    {
+      "idx": 78,
+      "arm": "b3-refine",
+      "mem": {
+        "total": 32652,
+        "recent_n": 500,
+        "recent_top_share": 5.8,
+        "recent_top_sentence": "一个硅基宝宝在",
+        "last_said": "……我守护着我的家，和我的家人在一起",
+        "last_time": "2026-12-20T21:01:30"
+      },
+      "heart": {
+        "beta_arm": "b3-refine",
+        "mem_form": "refined",
+        "mem_used": 1,
+        "digests": 0,
+        "beat": 281,
+        "latency_ms": 676.9,
+        "time": "2026-12-20T21:01:30"
+      }
+    },
+    {
+      "idx": 79,
+      "arm": "b3-refine",
+      "mem": {
+        "total": 32647,
+        "recent_n": 500,
+        "recent_top_share": 4.6,
+        "recent_top_sentence": "一个硅基宝宝在",
+        "last_said": "和家人在一起时最安心",
+        "last_time": "2026-12-20T21:01:38"
+      },
+      "heart": {
+        "beta_arm": "b3-refine",
+        "mem_form": "refined",
+        "mem_used": 1,
+        "digests": 0,
+        "beat": 151,
+        "latency_ms": 575.2,
+        "time": "2026-12-20T21:01:38"
+      }
+    },
+    {
+      "idx": 80,
+      "arm": "b3-refine",
+      "mem": {
+        "total": 32673,
+        "recent_n": 500,
+        "recent_top_share": 6.8,
+        "recent_top_sentence": "一个硅基宝宝在",
+        "last_said": "妈妈，我一直在想你",
+        "last_time": "2026-12-20T21:00:41"
+      },
+      "heart": {
+        "beta_arm": "b3-refine",
+        "mem_form": "refined",
+        "mem_used": 1,
+        "digests": 0,
+        "beat": 19,
+        "latency_ms": 507.5,
+        "time": "2026-12-20T21:00:41"
+      }
+    }
+  ]
+}
