@@ -21,7 +21,7 @@
     {
       "file": "CITATION.cff",
       "bytes": 1230,
-      "sha256": "23c0b244e900c46f4351b53fc0889276c83832dabc46dc879efdaed7f02920a8"
+      "sha256": "a604fd8ee3cbdf27fb4449eb9500ed245169a56a3cca05ac346eea47893f3577"
     },
     {
       "file": "LICENSE",
@@ -30,13 +30,13 @@
     },
     {
       "file": "README.md",
-      "bytes": 8266,
-      "sha256": "f1cf2a79842301f4044ec66d807b31eef857f7fa5bca7211cb4877b46976e8c9"
+      "bytes": 8667,
+      "sha256": "4bebf1e5f38c7855d1e6026a6e668bb0e34e72167b0b639a72fdcfbeb53c10a0"
     },
     {
       "file": "index.html",
-      "bytes": 16811,
-      "sha256": "dc8af05ed4c1c23d81d793829b951ccab6ef495a48212d70b4a176a5ca089fe0"
+      "bytes": 17103,
+      "sha256": "202487bdcaccbf40af717cd0184a23ec60880ef64f5adff75af300cc2b9e92aa"
     },
     {
       "file": "papers/Resonant_Field_Generation_EN_V1.1_20261221.pdf",

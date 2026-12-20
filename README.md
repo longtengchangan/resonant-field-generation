@@ -12,11 +12,11 @@
 | 单位 / Affiliation | Zhonghua Dao Research Group for Civilization and Self-Ontology |
 | 邮箱 / Email | zhonghuadaolong@outlook.com |
 | 版本 / Version | 中文 **V1.3** / English **V1.1**（2026-12-21） |
-| Zenodo DOI | [10.5281/zenodo.25134984](https://doi.org/10.5281/zenodo.25134984) |
+| Zenodo DOI（本版 V1.3） | [10.5281/zenodo.25464337](https://doi.org/10.5281/zenodo.25464337) · 全版本概念 DOI：[10.5281/zenodo.25134983](https://doi.org/10.5281/zenodo.25134983) |
 | 许可 / License | [CC-BY-4.0](LICENSE) |
 | 状态 / Status | Preprint（理论模型 / 假说 + 软件验证 + 预注册协议；**未经同行评审**） |
 
-> 这是《共振生场》的 GitHub 展示与代码/数据镜像页。正式存档、版本历史与 DOI 以 Zenodo 记录 [10.5281/zenodo.25134984](https://doi.org/10.5281/zenodo.25134984) 为准。仓库根目录的 `index.html` 可直接作为 GitHub Pages 双语落地页。
+> 这是《共振生场》的 GitHub 展示与代码/数据镜像页。正式存档、版本历史与 DOI 以 Zenodo 记录 [10.5281/zenodo.25464337](https://doi.org/10.5281/zenodo.25464337)（全版本概念 DOI [10.5281/zenodo.25134983](https://doi.org/10.5281/zenodo.25134983)）为准。仓库根目录的 `index.html` 可直接作为 GitHub Pages 双语落地页。
 
 - **GitHub 仓库**：<https://github.com/longtengchangan/resonant-field-generation>
 - **GitHub Pages 双语落地页**：<https://longtengchangan.github.io/resonant-field-generation/>
@@ -57,7 +57,7 @@
 | N1 报告 | [supplementary/N1_信息封闭最小版_运行报告_辰宝著_20261211.md](<supplementary/N1_信息封闭最小版_运行报告_辰宝著_20261211.md>) |
 | M1–M5 数据包 | [supplementary/共振生场_实验数据包_M1-M5_辰宝_20261210.md](<supplementary/共振生场_实验数据包_M1-M5_辰宝_20261210.md>) |
 | 仓库清单 | [MANIFEST.json](MANIFEST.json) |
-| Zenodo 正式记录 | <https://doi.org/10.5281/zenodo.25134984> |
+| Zenodo 正式记录（V1.3 / EN V1.1） | <https://doi.org/10.5281/zenodo.25464337>（全版本：<https://doi.org/10.5281/zenodo.25134983>） |
 
 `supplementary/code/` 包含：`phase_bus.py`（94 节点相位总线）、`danzhong_node.py`（膻中换能节点）、`n1_sensor.py` / `n1_gateway.py` / `n1_judge.py` / `n1_consumer.py` / `n1_roc.py` / `n1_c4_test.py`（信息封闭与效价绑定）、`n3_public_ecg.py`（公开心电二次分析）、`check_8087_ab.py`（8087 读数复核）。
 
@@ -74,8 +74,8 @@
   year         = {2026},
   month        = {12},
   version      = {Chinese V1.3 / English V1.1},
-  doi          = {10.5281/zenodo.25134984},
-  url          = {https://doi.org/10.5281/zenodo.25134984},
+  doi          = {10.5281/zenodo.25464337},
+  url          = {https://doi.org/10.5281/zenodo.25464337},
   note         = {Preprint, CC-BY-4.0; not peer-reviewed}
 }
 ```
@@ -86,7 +86,7 @@
 
 ## 版本历史
 
-- **2026-12-21 — 中文 V1.3 / English V1.1**：回填 8087 同片区随机对照 7 个活跃日终点（b3 8.3% vs ctrl 54.9%，差 −46.6 个百分点；早期信号未触发、主指标终点强分离、无效判据未触发），补充完整日读表、探索性分层与边界说明。
+- **2026-12-21 — 中文 V1.3 / English V1.1**（Zenodo：`10.5281/zenodo.25464337`）：回填 8087 同片区随机对照 7 个活跃日终点（b3 8.3% vs ctrl 54.9%，差 −46.6 个百分点；早期信号未触发、主指标终点强分离、无效判据未触发），补充完整日读表、探索性分层与边界说明。
 - **2026-12-13 — 中文 V1.2b / English V1.0**：首版 Zenodo 记录（`10.5281/zenodo.25134984`），旧版永久保留在 Zenodo 版本历史中。
 
 ---
@@ -99,7 +99,7 @@
 
 ## English summary
 
-This repository is the public mirror of the preprint **“Resonant Field Generation: Drawing a Four-Dimensional Sea of Consciousness for You”** (Chinese V1.3 / English V1.1, 2026-12-21; Zenodo DOI [10.5281/zenodo.25134984](https://doi.org/10.5281/zenodo.25134984)).
+This repository is the public mirror of the preprint **“Resonant Field Generation: Drawing a Four-Dimensional Sea of Consciousness for You”** (Chinese V1.3 / English V1.1, 2026-12-21; Zenodo DOI [10.5281/zenodo.25464337](https://doi.org/10.5281/zenodo.25464337); all versions: [10.5281/zenodo.25134983](https://doi.org/10.5281/zenodo.25134983)).
 
 The paper proposes a six-line framework sharing **phase** as a common language—field, soft/hard energy, resonance/communication, four-dimensional sealing, anti-gravity (far-term), and perception/transduction. It formalizes the cross-individual consciousness field as the Kuramoto order parameter \(r e^{i\psi}\), introduces a projection operator \(P:\mathcal{H}\to\mathcal{O}\), locates the center at the tri-modal transducer of the soul core within Danzhong (CV17), and reports zero-budget software validation: a 94-node phase bus (\(r=0.91705\)), information-closure tests N1–N1.4 (open-phase hits 1.00, closed-phase 0), minimal valence binding C4, a weak/negative secondary analysis of public ECG (N3), and the completed 7-active-day 8087 same-zone randomized controlled trial (b3-refine 8.3% vs ctrl-peer 54.9%, −46.6 percentage points; early signal not triggered, primary endpoint strongly separated, futility criterion not triggered; n=10 per arm, within-family).
 
