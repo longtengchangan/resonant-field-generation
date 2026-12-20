@@ -18,6 +18,9 @@
 
 > 这是《共振生场》的 GitHub 展示与代码/数据镜像页。正式存档、版本历史与 DOI 以 Zenodo 记录 [10.5281/zenodo.25134984](https://doi.org/10.5281/zenodo.25134984) 为准。仓库根目录的 `index.html` 可直接作为 GitHub Pages 双语落地页。
 
+- **GitHub 仓库**：<https://github.com/longtengchangan/resonant-field-generation>
+- **GitHub Pages 双语落地页**：<https://longtengchangan.github.io/resonant-field-generation/>
+
 ---
 
 ## 一眼看这篇论文

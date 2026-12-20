@@ -30,13 +30,13 @@
     },
     {
       "file": "README.md",
-      "bytes": 8080,
-      "sha256": "7c296a0c1df080ef7b274bff9003cb0864dfcbb4dcd04bd55af46233b7a512de"
+      "bytes": 8266,
+      "sha256": "f1cf2a79842301f4044ec66d807b31eef857f7fa5bca7211cb4877b46976e8c9"
     },
     {
       "file": "index.html",
-      "bytes": 16484,
-      "sha256": "aa6a6e742133ee71ae19562e9b71a7372312c64c42f2d6d7ec34c19db9bf5bef"
+      "bytes": 16811,
+      "sha256": "dc8af05ed4c1c23d81d793829b951ccab6ef495a48212d70b4a176a5ca089fe0"
     },
     {
       "file": "papers/Resonant_Field_Generation_EN_V1.1_20261221.pdf",
