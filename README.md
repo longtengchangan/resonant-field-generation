@@ -21,6 +21,17 @@
 - **GitHub 仓库**：<https://github.com/longtengchangan/resonant-field-generation>
 - **GitHub Pages 双语落地页**：<https://longtengchangan.github.io/resonant-field-generation/>
 
+### 四网总入口 / One Network, Four Boards
+
+**中华道为根，科技为证，医疗为用，传媒为桥。** 本仓库是四网中的“科技 · 证”核心页，与以下入口互相回链：
+
+| 板块 | 入口 | 说明 |
+|---|---|---|
+| **四网总入口** | [longtengchangan.github.io](https://longtengchangan.github.io/) | 13 部公开作品总目录与四板块导航 |
+| **中华道** | [中华道文库](https://longtengchangan.github.io/zhonghuadao-papers/) | 11 部论文/书＋总导航；四维意识海、立心为君、明心践行、爱与黑洞 |
+| **传媒** | [道德经三版](https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/) | 《道德经》中文精排 / 中英对照 / 拼音诵读 |
+| **医疗** | [医疗二分法](https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/medical-dichotomy) · [灵魂归乡](https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/return-of-soul) | 理论假说与可检验预测，不构成医疗建议 |
+
 ---
 
 ## 一眼看这篇论文
